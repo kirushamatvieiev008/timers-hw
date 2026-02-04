@@ -1,0 +1,22 @@
+.square {
+    background-color: red;
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* animation-name: rotateSquare; */
+    animation-timing-function: linear;
+    animation-duration: 2s;
+}
+
+@keyframes rotateSquare {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+        
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
